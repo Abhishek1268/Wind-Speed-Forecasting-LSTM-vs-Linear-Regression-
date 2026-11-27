@@ -2,7 +2,7 @@
 
 ## Overview
 Deep learning model for wind speed forecasting using 
-Long Short-Term Memory (LSTM) neural networks — 
+Long Short-Term Memory (LSTM) neural networks, 
 developed as part of M.Eng. Smart Energy Systems 
 at Hochschule Ansbach, Germany.
 
@@ -38,7 +38,7 @@ real-world wind measurement data.
 
 ## Project Context
 Developed as part of M.Eng. Smart Energy Systems 
-coursework — demonstrating application of deep 
+coursework - demonstrating application of deep 
 learning to renewable energy forecasting. 
 Accurate wind speed forecasting is critical for 
 yield estimation and grid integration of wind 
@@ -46,6 +46,6 @@ energy projects.
 
 ## Author
 Abhishekkumar Prakashkumar Panchal
-M.Eng. Smart Energy Systems — Hochschule Ansbach
+M.Eng. Smart Energy Systems | Hochschule Ansbach
 LinkedIn: https://www.linkedin.com/in/abhishekkumar-prakashkumar-panchal
 Email: abhishekpanchal3041@gmail.com

@@ -38,7 +38,7 @@ real-world wind measurement data.
 
 ## Project Context
 Developed as part of M.Eng. Smart Energy Systems 
-coursework - demonstrating application of deep 
+coursework, demonstrating application of deep 
 learning to renewable energy forecasting. 
 Accurate wind speed forecasting is critical for 
 yield estimation and grid integration of wind 
